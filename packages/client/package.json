@@ -1,0 +1,11 @@
+{
+  "name": "@llm-client/client",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "serve public -l 5000 -C"
+  },
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+}
